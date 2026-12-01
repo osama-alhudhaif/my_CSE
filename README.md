@@ -5,8 +5,6 @@
 
 ## المصادر
 
-- CS50x من Harvard (المنهج والـProblem Sets)
-- شرح غريب الشيخ بالعربي (كورس CS50 بالعربي)
 - منصة سطر (مسار نظام Linux)
 
 ## السجل
@@ -25,13 +23,13 @@
 | 10 | مسار Linux على سطر (10 دورات) | — |
 | 11 | Mario: nested loops و do while | [D11](D11/) |
 | 12 | Operators و truncation و type casting | [D12](D12/) |
-| 13 | Section 1 و Problem Set 1: Hello، ومشروع Scratch | — |
-| 14 | Problem Set 1: Mario و Cash، وإقفال Week 1 | — |
-| 15 | Lecture 2: Arrays | — |
+| 13 | تمارين Hello، ومشروع Scratch | — |
+| 14 | تمارين Mario و Cash | — |
+| 15 | Arrays | — |
 
 ## التشغيل
 
-الملفات تستخدم مكتبة CS50، فالترجمة تحتاج `-lcs50`:
+الملفات تستخدم مكتبة خارجية لقراءة المدخلات، فالترجمة تحتاج `-lcs50`:
 
 ```bash
 cd D4
